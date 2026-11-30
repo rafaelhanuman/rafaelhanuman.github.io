@@ -194,7 +194,7 @@ REPORTERO 3D/CARTOON EN 3D
                 camera.position.set(0, 1.5, 20); 
 
 // 2. Renderizador Assíncrono WebGPU atrelado à Div CONTAINER_ITEM25
-const renderer = new THREE.WebGPURenderer({ antialias: true, alpha: true }); // <- Adicionado alpha: true
+const renderer = new THREE.WebGPURenderer({ antialias: true, alpha: false }); // <- Adicionado alpha: true
 await renderer.init(); 
 renderer.setSize(width, height);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
