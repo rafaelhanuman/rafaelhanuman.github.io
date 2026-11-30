@@ -198,7 +198,7 @@ const renderer = new THREE.WebGPURenderer({ antialias: true, alpha: false }); //
 await renderer.init(); 
 renderer.setSize(width, height);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-renderer.setClearColor(0x000000, 0); // <- Define a cor de fundo como transparente (alpha 0)
+renderer.setClearColor(0xffffff, 1); // <- Define a cor de fundo como transparente (alpha 0)
 container.appendChild(renderer.domElement);
 
 
